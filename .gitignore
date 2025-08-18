@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.pyo
+
+# 仮想環境
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebookのチェックポイント
+.ipynb_checkpoints/
+
+# ログ・一時ファイル
+*.log
+*.tmp
+*.swp
+.DS_Store
+
+# 動画・画像など大容量ファイル
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+
+# YOLOv8関連（学習済み重みや出力）
+runs/
+weights/
+*.pt
+*.onnx
+
+# その他
+.idea/
+.vscode/
