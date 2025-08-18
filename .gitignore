@@ -39,6 +39,8 @@ runs/
 weights/
 *.pt
 *.onnx
+*.xml
+
 
 # その他
 .idea/
